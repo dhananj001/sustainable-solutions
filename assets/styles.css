@@ -311,7 +311,7 @@ button:focus-visible {
   .wordmark-kinetic {
     color: transparent;
     -webkit-text-fill-color: transparent;
-    background-image: url("images/wordmark-mask-custom.jpg");
+    background-image: url("images/wordmark-mask-custom.webp");
     background-size: 140% auto;
     background-position: 0% 35%;
     -webkit-background-clip: text; /* taste-skill-ignore */
