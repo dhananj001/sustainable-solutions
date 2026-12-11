@@ -318,5 +318,42 @@
       allGrid.hidden = isOpen;
     });
   }
+
+  // 5. Sticky Header & Mobile Floating Dock: compact + hide on scroll down, reveal on scroll up
+  const siteHeader = document.getElementById('site-header');
+  const mobileDock = document.getElementById('mobile-dock');
+  if (siteHeader || mobileDock) {
+    let lastScrollY = window.scrollY;
+    let ticking = false;
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const currentY = window.scrollY;
+          const delta = currentY - lastScrollY;
+          const menuOpen = menuBtn && menuBtn.getAttribute('aria-expanded') === 'true';
+
+          if (siteHeader) {
+            siteHeader.classList.toggle('is-scrolled', currentY > 48);
+          }
+
+          if (currentY < 48 || delta < -6 || menuOpen) {
+            if (siteHeader) siteHeader.classList.remove('is-hidden');
+            if (mobileDock) mobileDock.classList.remove('is-hidden');
+          } else if (delta > 8 && currentY > 96) {
+            if (siteHeader) siteHeader.classList.add('is-hidden');
+            if (mobileDock) mobileDock.classList.add('is-hidden');
+          }
+
+          lastScrollY = currentY;
+          ticking = false;
+        });
+      },
+      { passive: true }
+    );
+  }
 })();
 

@@ -25,11 +25,11 @@
 <body class="bg-[var(--bg)] text-[var(--ink)] font-sans antialiased">
 
   <!-- TOP NAVIGATION -->
-  <header class="page-container pt-7 pb-4">
-    <div class="axis-grid items-center">
-      <div class="flex items-center justify-between lg:justify-start">
+  <header id="site-header" class="site-header sticky top-0 z-40 page-container pt-6 pb-4">
+    <div id="site-header-bar" class="site-header-bar axis-grid items-center"> <!-- taste-skill-ignore -->
+      <div class="w-full lg:w-auto flex items-center justify-between lg:justify-start">
         <a href="#top" class="inline-flex items-center gap-3 text-[var(--ink)] no-underline">
-          <img src="assets/images/ss-logo.png" alt="Sustainable Solutions Pvt. Ltd. emblem" width="36" height="36" class="w-9 h-9 object-contain">
+          <img src="assets/images/ss-logo.png" alt="Sustainable Solutions Pvt. Ltd. emblem" width="36" height="36" class="w-9 h-9 object-contain mix-blend-multiply">
           <span class="font-medium text-[17px] tracking-[-0.02em]">Sustainable Solutions</span>
         </a>
         <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden btn-surface px-4 py-2 text-[14px]">
@@ -43,7 +43,7 @@
           <a href="#assignments" class="text-[var(--ink)] hover:text-[var(--accent)] no-underline transition-colors">Assignments</a>
           <a href="#leadership" class="text-[var(--ink)] hover:text-[var(--accent)] no-underline transition-colors">Leadership</a>
         </nav>
-        <a href="#contact" class="btn-primary">Engage with us</a>
+        <a href="#contact" class="header-cta btn-primary">Engage with us</a>
       </div>
     </div>
 
@@ -161,10 +161,10 @@
         </div>
       </div>
 
-      <div class="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+      <div class="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
         <!-- Left tile: 16:10 wide photo with top-right solid paper overlay -->
         <div class="lg:col-span-8 relative reveal-item overflow-hidden">
-          <img src="assets/images/pune-campus.webp" alt="Green-certified industrial engineering campus in Pune with solar shading louvers and native trees" width="1152" height="864" loading="lazy" decoding="async" class="w-full aspect-[16/10] object-cover photo-reveal">
+          <img src="assets/images/pune-campus.webp" alt="Green-certified industrial engineering campus in Pune with solar shading louvers and native trees" width="1152" height="864" loading="lazy" decoding="async" class="w-full h-full aspect-[16/10] object-cover photo-reveal">
           <div class="lg:absolute lg:top-0 lg:right-0 lg:w-[330px] bg-[var(--bg)] pt-4 lg:p-6">
             <p class="m-0 text-[16px] leading-[1.5] text-[var(--ink)]">
               Our Pune and Sweden practices serve manufacturing, automotive, cement, metal, and IT enterprises through structured workshops, materiality matrices, and daily management review mechanisms.
@@ -172,10 +172,10 @@
           </div>
         </div>
 
-        <!-- Right tile: Flat sage colour tile with inline SVG corridor diagram + 2x2 facts -->
-        <div class="lg:col-span-4 flex flex-col gap-6 reveal-item" data-delay="120">
-          <div class="bg-[var(--field-sage)] p-5 lg:p-8 lg:h-[260px] flex flex-col justify-between gap-4">
-            <svg viewBox="0 0 320 150" class="w-full h-24 lg:h-32" role="img" aria-label="Operational corridor linking Pune, India and Göteborg, Sweden">
+        <!-- Right tile: Flat sage colour tile with inline SVG corridor diagram + 2x2 facts + Sectors block -->
+        <div class="lg:col-span-4 flex flex-col justify-between gap-5 reveal-item" data-delay="120">
+          <div class="bg-[var(--field-sage)] p-5 lg:p-7 flex flex-col justify-between gap-4">
+            <svg viewBox="0 0 320 150" class="w-full h-24 lg:h-28" role="img" aria-label="Operational corridor linking Pune, India and Göteborg, Sweden">
               <path d="M28 118 C95 112, 130 58, 178 52 C222 46, 255 34, 290 28" fill="none" stroke="#1f513b" stroke-width="2" class="corridor-path"/>
               <circle cx="28" cy="118" r="6" fill="#0c120e"/>
               <circle cx="290" cy="28" r="6" fill="#1f513b"/>
@@ -187,7 +187,7 @@
             </p>
           </div>
 
-          <dl class="grid grid-cols-2 gap-x-6 gap-y-5 m-0 tabular">
+          <dl class="grid grid-cols-2 gap-x-6 gap-y-4 m-0 tabular px-1">
             <div>
               <dt class="text-[13px] text-[var(--muted)]">Headquarters</dt>
               <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">Pune, India</dd>
@@ -205,6 +205,19 @@
               <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">GRI · IR · SASB · BRSR</dd>
             </div>
           </dl>
+
+          <div class="bg-[var(--field-forest)] text-[var(--field-forest-ink)] p-5 lg:p-6 flex flex-col justify-between gap-3">
+            <div>
+              <p class="m-0 text-[13px] text-[var(--field-sage)]">Sectors &amp; Recognition</p>
+              <p class="mt-1.5 mb-0 text-[14px] leading-[1.5] text-white">
+                Metal, Cement, Automotive, IT, Oil &amp; Gas, and F&amp;B · Mahatma Award recipient for CSR.
+              </p>
+            </div>
+            <a href="#assignments" class="inline-flex items-center gap-1.5 text-[14px] font-medium text-[var(--field-sage)] hover:text-white no-underline">
+              <span>Explore assignments</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -772,14 +785,20 @@
     </div>
   </footer>
 
-  <!-- MOBILE THUMB-ZONE ACTION BAR (< lg) -->
-  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[var(--field-forest)] text-[var(--field-forest-ink)] grid grid-cols-2">
-    <a href="tel:+919765999566" class="flex items-center justify-center min-h-[52px] text-[15px] font-medium text-[var(--field-sage)] no-underline tabular">
-      Call +91 97659 99566
-    </a>
-    <a href="#contact" class="flex items-center justify-center min-h-[52px] bg-[var(--accent)] text-[var(--accent-ink)] text-[15px] font-medium no-underline">
-      Engage with us
-    </a>
+  <!-- MOBILE THUMB-ZONE FLOATING DOCK (< lg) -->
+  <div id="mobile-dock" class="mobile-dock lg:hidden fixed bottom-4 inset-x-0 z-40 px-4 pointer-events-none flex justify-center">
+    <div style="border-radius: 22px 6px 22px 6px;" class="pointer-events-auto w-full max-w-sm bg-[#0c1811]/95 p-1.5 flex items-center justify-between gap-2 shadow-[0_14px_36px_rgba(0,0,0,0.28)]"> <!-- taste-skill-ignore -->
+      <a href="tel:+919765999566" aria-label="Call Sustainable Solutions" class="flex items-center gap-2 py-2.5 px-4 text-[#d1ddd3] hover:text-white text-[13px] font-medium no-underline active:scale-95 transition-transform">
+        <svg viewBox="0 0 20 20" class="w-4 h-4 shrink-0 text-[var(--field-sage)]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3.5 4.5C3.5 3.67 4.17 3 5 3h2.2c.4 0 .76.24.91.61l1.02 2.54c.14.34.04.73-.24.97L7.6 8.2a10.5 10.5 0 0 0 4.2 4.2l1.08-1.29c.24-.28.63-.38.97-.24l2.54 1.02c.37.15.61.51.61.91V15c0 .83-.67 1.5-1.5 1.5C9.15 16.5 3.5 10.85 3.5 4.5Z"/>
+        </svg>
+        <span>Call</span>
+      </a>
+      <a href="#contact" style="border-radius: 16px 4px 16px 4px;" class="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-4 bg-[#eef3ef] hover:bg-white text-[#0c120e] text-[13px] font-medium no-underline active:scale-95 transition-[background-color,transform]">
+        <span>Engage with us</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
   </div>
 
   <script src="assets/main.js" defer></script>
