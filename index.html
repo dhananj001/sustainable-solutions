@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainable Solutions Pvt. Ltd. | Consultancy, Training &amp; Advocacy</title>
+  <meta name="description" content="Sustainable Solutions Pvt. Ltd.: Industrial consultancy, Total Productive Maintenance (TPM), BRSR decarbonization, and CSR governance across Pune and Sweden.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Hanken Grotesk"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-[var(--bg)] text-[var(--ink)] font-sans antialiased">
+
+  <!-- TOP NAVIGATION -->
+  <header class="page-container pt-7 pb-4">
+    <div class="axis-grid items-center">
+      <div class="flex items-center justify-between lg:justify-start">
+        <a href="#top" class="inline-flex items-center gap-3 text-[var(--ink)] no-underline">
+          <img src="assets/images/ss-logo.png" alt="Sustainable Solutions Pvt. Ltd. emblem" width="36" height="36" class="w-9 h-9 object-contain">
+          <span class="font-medium text-[17px] tracking-[-0.02em]">Sustainable Solutions</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden btn-surface px-4 py-2 text-[14px]">
+          Menu
+        </button>
+      </div>
+
+      <div class="hidden lg:flex items-center justify-between">
+        <nav aria-label="Primary navigation" class="flex items-center gap-8 text-[15px] font-medium">
+          <a href="#practice" class="text-[var(--ink)] hover:text-[var(--accent)] no-underline transition-colors">Practice</a>
+          <a href="#assignments" class="text-[var(--ink)] hover:text-[var(--accent)] no-underline transition-colors">Assignments</a>
+          <a href="#leadership" class="text-[var(--ink)] hover:text-[var(--accent)] no-underline transition-colors">Leadership</a>
+        </nav>
+        <a href="#contact" class="btn-primary">Engage with us</a>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden mt-4 bg-[var(--surface)] p-5">
+      <ul class="flex flex-col gap-3 text-[17px] font-medium list-none m-0 p-0">
+        <li><a href="#context" class="block py-1 text-[var(--ink)] no-underline">Context</a></li>
+        <li><a href="#practice" class="block py-1 text-[var(--ink)] no-underline">Practice</a></li>
+        <li><a href="#assignments" class="block py-1 text-[var(--ink)] no-underline">Assignments</a></li>
+        <li><a href="#leadership" class="block py-1 text-[var(--ink)] no-underline">Leadership</a></li>
+        <li class="pt-2"><a href="#contact" class="btn-primary w-full">Engage with us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: Editorial Masthead Band + Statement on 42% Axis -->
+    <section aria-label="Introduction" class="page-container lg:min-h-[calc(100svh-88px)] flex flex-col lg:justify-between pb-12 lg:pb-14 pt-2 lg:pt-4">
+      <!-- Masthead Band: Wide architectural & industrial mosaic across upper first screen -->
+      <div class="grid grid-cols-12 gap-2 lg:gap-3 lg:h-[48svh] hero-fade reveal-item">
+        <div class="col-span-12 lg:col-span-7 h-[30svh] sm:h-[36svh] lg:h-full overflow-hidden bg-[var(--surface)]">
+          <img src="assets/images/pune-campus.jpg" alt="Sustainable Solutions green-certified industrial engineering campus in Pune" width="1152" height="864" class="w-full h-full object-cover photo-drift">
+        </div>
+        <div class="col-span-6 lg:col-span-3 h-[17svh] sm:h-[22svh] lg:h-full overflow-hidden bg-[var(--surface)]">
+          <img src="assets/images/sweden-factory.jpg" alt="AB SKF precision bearing manufacturing facility in Göteborg, Sweden" width="1248" height="832" class="w-full h-full object-cover">
+        </div>
+        <div class="col-span-6 lg:col-span-2 h-[17svh] sm:h-[22svh] lg:h-full bg-[var(--field-sage)] p-4 lg:p-6 flex flex-col justify-between">
+          <p class="m-0 text-[13px] lg:text-[14px] font-medium leading-[1.35] text-[var(--field-sage-ink)]">
+            Consultancy · Training · Advocacy
+          </p>
+          <div class="tabular">
+            <p class="m-0 text-[24px] lg:text-[32px] font-medium leading-none text-[var(--field-sage-ink)]">40+ yrs</p>
+            <p class="mt-1.5 lg:mt-2 mb-0 text-[13px] text-[var(--field-sage-ink)]">Pune &amp; Göteborg</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower Hero Band: 42% Axis Statement & Supporting Copy -->
+      <div class="axis-grid items-end pt-7 lg:pt-10">
+        <div class="lg:pr-12 order-2 lg:order-1 mt-4 lg:mt-0">
+          <p class="hero-fade reveal-item text-[var(--muted)] text-[17px] lg:text-[18px] leading-[1.5] max-w-[34ch] m-0">
+            Consultancy, training, and governance advocacy for industrial excellence and corporate sustainability.
+          </p>
+          <div class="hero-fade reveal-item mt-6 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-5">
+            <a href="#contact" class="btn-primary w-full sm:w-auto">Engage with us</a>
+            <a href="#assignments" class="text-[var(--ink)] text-[15px] font-medium underline underline-offset-4 hover:text-[var(--accent)] text-center sm:text-left py-2 sm:py-0">View assignments</a>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2">
+          <h1 class="m-0 font-medium text-[clamp(2.25rem,9.2vw,5.1rem)] lg:text-[clamp(2.35rem,5.8vw,5.1rem)] leading-[0.95] tracking-[-0.04em] text-[var(--ink)]">
+            <span class="line-mask"><span class="line-inner hero-line">Sustainable change</span></span>
+            <span class="line-mask"><span class="line-inner hero-line">towards excellence</span></span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: INTRO — The Context (Clean 12-col split, zero text-over-photo collision) -->
+    <section id="context" class="page-container pt-12 lg:pt-20 pb-14 lg:pb-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-5">
+          <h2 class="reveal-item m-0 font-medium text-[clamp(2.1rem,4.2vw,3.75rem)] leading-[1.02] tracking-[-0.035em] text-[var(--ink)] max-w-[14ch]">
+            Four decades of industrial rigour
+          </h2>
+          <p class="reveal-item mt-6 text-[18px] lg:text-[21px] leading-[1.45] text-[var(--muted)] max-w-[34ch]" data-delay="80">
+            Incorporated by industry veterans in Pune, Sustainable Solutions Pvt. Ltd. aligns operational profitability with ethical, environmental, and human-rights governance.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 reveal-item" data-delay="100">
+          <div class="overflow-hidden bg-[var(--surface)]">
+            <img src="assets/images/pune-precision-plant.jpg" alt="Spotless precision engineering plant in Pune with 5S floor markings and sunlit courtyard trees" width="864" height="1152" class="w-full h-[46svh] lg:h-[62svh] object-cover photo-drift">
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary photograph + Foundational Context Definitions -->
+      <div class="mt-10 lg:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-stretch">
+        <div class="lg:col-span-5 order-2 lg:order-1 reveal-item">
+          <div class="overflow-hidden bg-[var(--surface)]">
+            <img src="assets/images/engineering-desk.jpg" alt="Oak strategy desk with machined steel bearing ring, vernier caliper, plant layout drawings, and fresh leaves" width="864" height="1152" loading="lazy" class="w-full aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[260px] lg:max-h-[380px] object-cover photo-reveal">
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 order-1 lg:order-2 grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6">
+          <div class="reveal-item bg-[var(--surface)] p-7 lg:p-9 flex flex-col justify-between" data-delay="60">
+            <h3 class="m-0 font-medium text-[21px] tracking-[-0.02em] text-[var(--ink)]">Corporate sustainability</h3>
+            <p class="mt-4 mb-0 text-[16px] leading-[1.55] text-[var(--muted)]">
+              An approach aiming to create long-term stakeholder value through a business strategy focused on the ethical, social, environmental, cultural, and economic dimensions of doing business.
+            </p>
+          </div>
+          <div class="reveal-item bg-[var(--field-sage)] p-7 lg:p-9 flex flex-col justify-between" data-delay="140">
+            <h3 class="m-0 font-medium text-[21px] tracking-[-0.02em] text-[var(--field-sage-ink)]">Sustainable solution</h3>
+            <p class="mt-4 mb-0 text-[16px] leading-[1.55] text-[var(--field-sage-ink)]">
+              A structured process enabling a person, company, community, or network to achieve lasting operational results in a sustainable way, by adopting a sustainable strategy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT — Wide photo, colour tile, facts (Four Core Pillars & Corridor) -->
+    <section class="page-container py-14 lg:py-20">
+      <div class="axis-grid items-end">
+        <div class="lg:pr-8">
+          <h2 class="reveal-item m-0 font-medium text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.03em] text-[var(--ink)]">
+            Four core pillars
+          </h2>
+        </div>
+        <div>
+          <p class="reveal-item mt-4 lg:mt-0 mb-0 text-[18px] lg:text-[21px] leading-[1.45] text-[var(--muted)] max-w-[48ch]" data-delay="80">
+            Every engagement bridges boardroom strategy with shop-floor execution, combining Total Productive Maintenance, Lean transformation, Scope 1–3 decarbonization, and statutory CSR and POSH governance.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <!-- Left tile: 16:10 wide photo with top-right solid paper overlay -->
+        <div class="lg:col-span-8 relative reveal-item overflow-hidden">
+          <img src="assets/images/pune-campus.jpg" alt="Green-certified industrial engineering campus in Pune with solar shading louvers and native trees" width="1600" height="1200" loading="lazy" class="w-full aspect-[16/10] object-cover photo-reveal">
+          <div class="lg:absolute lg:top-0 lg:right-0 lg:w-[330px] bg-[var(--bg)] pt-4 lg:p-6">
+            <p class="m-0 text-[16px] leading-[1.5] text-[var(--ink)]">
+              Our Pune and Sweden practices serve manufacturing, automotive, cement, metal, and IT enterprises through structured workshops, materiality matrices, and daily management review mechanisms.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right tile: Flat sage colour tile with inline SVG corridor diagram + 2x2 facts -->
+        <div class="lg:col-span-4 flex flex-col gap-6 reveal-item" data-delay="120">
+          <div class="bg-[var(--field-sage)] p-5 lg:p-8 lg:h-[260px] flex flex-col justify-between gap-4">
+            <svg viewBox="0 0 320 150" class="w-full h-24 lg:h-32" role="img" aria-label="Operational corridor linking Pune, India and Göteborg, Sweden">
+              <path d="M28 118 C95 112, 130 58, 178 52 C222 46, 255 34, 290 28" fill="none" stroke="#1f513b" stroke-width="2" class="corridor-path"/>
+              <circle cx="28" cy="118" r="6" fill="#0c120e"/>
+              <circle cx="290" cy="28" r="6" fill="#1f513b"/>
+              <text x="28" y="140" fill="#0c120e" font-size="13" font-family="Hanken Grotesk, sans-serif" font-weight="500">Pune · 18.5° N</text>
+              <text x="196" y="20" fill="#0c120e" font-size="13" font-family="Hanken Grotesk, sans-serif" font-weight="500">Göteborg · 57.7° N</text>
+            </svg>
+            <p class="m-0 text-[14px] font-medium text-[var(--field-sage-ink)]">
+              Consultancy · Training · Advocacy
+            </p>
+          </div>
+
+          <dl class="grid grid-cols-2 gap-x-6 gap-y-5 m-0 tabular">
+            <div>
+              <dt class="text-[13px] text-[var(--muted)]">Headquarters</dt>
+              <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">Pune, India</dd>
+            </div>
+            <div>
+              <dt class="text-[13px] text-[var(--muted)]">International</dt>
+              <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">Göteborg, Sweden</dd>
+            </div>
+            <div>
+              <dt class="text-[13px] text-[var(--muted)]">Leadership</dt>
+              <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">40+ years</dd>
+            </div>
+            <div>
+              <dt class="text-[13px] text-[var(--muted)]">Standards</dt>
+              <dd class="m-0 mt-1 text-[15px] font-medium text-[var(--ink)]">GRI · IR · SASB · BRSR</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <!-- Four Core Pillars concise row -->
+      <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-[var(--surface)] p-6 reveal-item">
+          <h3 class="m-0 text-[18px] font-medium text-[var(--ink)]">Sustainable business strategy</h3>
+          <p class="mt-2.5 mb-0 text-[15px] leading-[1.5] text-[var(--muted)]">Delivering customer service through efficient, effective, and sustainable operations.</p>
+        </div>
+        <div class="bg-[var(--surface)] p-6 reveal-item" data-delay="60">
+          <h3 class="m-0 text-[18px] font-medium text-[var(--ink)]">Lean &amp; agile operations</h3>
+          <p class="mt-2.5 mb-0 text-[15px] leading-[1.5] text-[var(--muted)]">Continuous operational improvement grounded in employee-driven Kaizen and TPM.</p>
+        </div>
+        <div class="bg-[var(--surface)] p-6 reveal-item" data-delay="120">
+          <h3 class="m-0 text-[18px] font-medium text-[var(--ink)]">Training &amp; capacity building</h3>
+          <p class="mt-2.5 mb-0 text-[15px] leading-[1.5] text-[var(--muted)]">Structured capability programs for tools and techniques that drive organizational excellence.</p>
+        </div>
+        <div class="bg-[var(--surface)] p-6 reveal-item" data-delay="180">
+          <h3 class="m-0 text-[18px] font-medium text-[var(--ink)]">Sustainability &amp; governance</h3>
+          <p class="mt-2.5 mb-0 text-[15px] leading-[1.5] text-[var(--muted)]">Community care, CSR governance, human rights audits, and equal-opportunity workplaces.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SHOWCASE — Revamped Areas of Expertise (Unified 4-Practice Visual Selector + Dossier) -->
+    <section id="practice" class="page-container py-14 lg:py-20">
+      <div class="axis-grid items-end mb-8 lg:mb-12">
+        <div class="lg:pr-8">
+          <h2 class="reveal-item m-0 font-medium text-[clamp(2rem,4vw,3.5rem)] leading-[1.05] tracking-[-0.03em] text-[var(--ink)]">
+            Areas of expertise
+          </h2>
+        </div>
+        <div>
+          <p class="reveal-item mt-4 lg:mt-0 mb-0 text-[18px] lg:text-[21px] leading-[1.45] text-[var(--muted)] max-w-[48ch]" data-delay="80">
+            Consultancy, training, and advocacy across four specialized practice areas. Select any practice below to inspect deliverables and frameworks.
+          </p>
+        </div>
+      </div>
+
+      <!-- MOBILE WORKFLOW (< lg): Inline Accordions (expands in place, zero scroll-hunting) -->
+      <div class="lg:hidden space-y-3">
+        <details open class="practice-accordion bg-[var(--surface)] reveal-item">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer list-none">
+            <div>
+              <span class="block text-[13px] font-medium text-[var(--accent)]">Lean · TPM · 5S · KPIs</span>
+              <span class="mt-1 block text-[19px] font-medium leading-[1.2] text-[var(--ink)]">Business Strategy &amp; Operational Excellence</span>
+            </div>
+            <span class="accordion-icon text-[22px] font-normal text-[var(--ink)] shrink-0" aria-hidden="true"></span>
+          </summary>
+          <div class="px-5 pb-6">
+            <img src="assets/images/sweden-factory.jpg" alt="Precision CNC bearing manufacturing floor in Sweden" width="1248" height="832" loading="lazy" class="w-full aspect-[16/9] object-cover mb-4">
+            <p class="m-0 text-[16px] leading-[1.5] text-[var(--muted)]">
+              Aligning customer needs across every organizational tier through Lean transformation, Total Productive Maintenance, and scorecard governance.
+            </p>
+            <ul class="mt-4 mb-0 pl-5 list-disc space-y-2 text-[15px] leading-[1.5] text-[var(--ink)]">
+              <li>Business strategy based on customer needs identification across all levels.</li>
+              <li>Lean transformation for maximum customer value and agility.</li>
+              <li>Employee engagement via Kaizens, 5S, and Umbrella projects.</li>
+              <li>Total Productive Maintenance (TPM) &amp; leading/lagging KPI scorecards.</li>
+            </ul>
+            <a href="mailto:shrikantsavangikar@gmail.com?subject=Enquiry%3A%20Business%20Strategy%20%26%20Operational%20Excellence" class="btn-primary w-full mt-5">
+              Request practice brief
+            </a>
+          </div>
+        </details>
+
+        <details class="practice-accordion bg-[var(--surface)] reveal-item" data-delay="60">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer list-none">
+            <div>
+              <span class="block text-[13px] font-medium text-[var(--accent)]">Workshops · Scorecards · Daily Management</span>
+              <span class="mt-1 block text-[19px] font-medium leading-[1.2] text-[var(--ink)]">Capacity Building &amp; Management Trainings</span>
+            </div>
+            <span class="accordion-icon text-[22px] font-normal text-[var(--ink)] shrink-0" aria-hidden="true"></span>
+          </summary>
+          <div class="px-5 pb-6">
+            <img src="assets/images/training.png" alt="Capacity building and management training workshop" width="1920" height="1080" loading="lazy" class="w-full aspect-[16/9] object-cover mb-4">
+            <p class="m-0 text-[16px] leading-[1.5] text-[var(--muted)]">
+              Interactive workshops involving all employees to embed daily management processes, review mechanisms, and value-chain excellence.
+            </p>
+            <ul class="mt-4 mb-0 pl-5 list-disc space-y-2 text-[15px] leading-[1.5] text-[var(--ink)]">
+              <li>Strategy building, goal setting, and monitoring via interactive workshops.</li>
+              <li>KPI and scorecard process building for operational teams and management.</li>
+              <li>Daily management processes with strong review mechanisms.</li>
+              <li>Manufacturing and non-manufacturing excellence across the value chain.</li>
+            </ul>
+            <a href="mailto:shrikantsavangikar@gmail.com?subject=Enquiry%3A%20Capacity%20Building%20%26%20Management%20Trainings" class="btn-primary w-full mt-5">
+              Request practice brief
+            </a>
+          </div>
+        </details>
+
+        <details class="practice-accordion bg-[var(--surface)] reveal-item" data-delay="120">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer list-none">
+            <div>
+              <span class="block text-[13px] font-medium text-[var(--accent)]">Scope 1·2·3 · BRSR · GRI · CSR</span>
+              <span class="mt-1 block text-[19px] font-medium leading-[1.2] text-[var(--ink)]">Sustainability &amp; CSR Governance</span>
+            </div>
+            <span class="accordion-icon text-[22px] font-normal text-[var(--ink)] shrink-0" aria-hidden="true"></span>
+          </summary>
+          <div class="px-5 pb-6">
+            <img src="assets/images/solar-louvers.jpg" alt="Solar photovoltaic louvers on a sustainable industrial building" width="864" height="1152" loading="lazy" class="w-full aspect-[16/9] object-cover mb-4">
+            <p class="m-0 text-[16px] leading-[1.5] text-[var(--muted)]">
+              End-to-end decarbonization mapping across Scope 1, 2, and 3 alongside BRSR facilitation, materiality matrices, and statutory CSR governance.
+            </p>
+            <ul class="mt-4 mb-0 pl-5 list-disc space-y-2 text-[15px] leading-[1.5] text-[var(--ink)]">
+              <li>Management training on decarbonization fundamentals (Scope 1, 2, and 3).</li>
+              <li>BRSR facilitation, sustainability policy, and materiality target workshops.</li>
+              <li>CSR portfolio evolution, governance frameworks, and statutory compliance.</li>
+              <li>Periodic CSR impact evaluation and community intervention advocacy.</li>
+            </ul>
+            <a href="mailto:shrikantsavangikar@gmail.com?subject=Enquiry%3A%20Sustainability%2C%20BRSR%20%26%20CSR%20Governance" class="btn-primary w-full mt-5">
+              Request practice brief
+            </a>
+          </div>
+        </details>
+
+        <details class="practice-accordion bg-[var(--surface)] reveal-item" data-delay="180">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer list-none">
+            <div>
+              <span class="block text-[13px] font-medium text-[var(--accent)]">Value-Chain Audits · Equal Opportunity · POSH</span>
+              <span class="mt-1 block text-[19px] font-medium leading-[1.2] text-[var(--ink)]">Human Rights &amp; Code of Conduct</span>
+            </div>
+            <span class="accordion-icon text-[22px] font-normal text-[var(--ink)] shrink-0" aria-hidden="true"></span>
+          </summary>
+          <div class="px-5 pb-6">
+            <img src="assets/images/vocational-skilling.jpg" alt="Modern vocational technical skilling and 5S quality-engineering workshop in India" width="864" height="1152" loading="lazy" class="w-full aspect-[16/9] object-cover mb-4">
+            <p class="m-0 text-[16px] leading-[1.5] text-[var(--muted)]">
+              Value-chain human rights compliance audits and gender-sensitization workshops that foster an equal-opportunity workplace.
+            </p>
+            <ul class="mt-4 mb-0 pl-5 list-disc space-y-2 text-[15px] leading-[1.5] text-[var(--ink)]">
+              <li>Mapping human rights compliance through the value chain against global norms.</li>
+              <li>Internal and value-chain human rights audits with ongoing monitoring.</li>
+              <li>Employee training for gender-neutral individual interactions within teams.</li>
+              <li>Gender sensitization and equal-opportunity workplace POSH programs.</li>
+            </ul>
+            <a href="mailto:shrikantsavangikar@gmail.com?subject=Enquiry%3A%20Human%20Rights%20%26%20POSH%20Capacity%20Building" class="btn-primary w-full mt-5">
+              Request practice brief
+            </a>
+          </div>
+        </details>
+      </div>
+
+      <!-- DESKTOP WORKFLOW (lg+): Unified 4-Practice Visual Selector + Dossier -->
+      <div class="hidden lg:block">
+      <div role="tablist" aria-label="Areas of expertise" class="grid grid-cols-4 gap-4">
+        <button type="button" role="tab" aria-selected="true" data-practice-tab="strategy" class="practice-card is-active relative overflow-hidden aspect-[16/10] lg:aspect-[4/5] bg-[var(--field-forest)] text-left p-0 border-0 cursor-pointer reveal-item">
+          <img src="assets/images/sweden-factory.jpg" alt="Precision CNC bearing manufacturing floor in Sweden" width="1248" height="832" loading="lazy" class="w-full h-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 p-4 lg:p-5 bg-black/70 text-white">
+            <span class="block text-[13px] text-[var(--field-sage)]">Lean · TPM · 5S · KPIs</span>
+            <span class="mt-1 block text-[18px] lg:text-[20px] font-medium leading-[1.2] tracking-[-0.015em]">Business Strategy &amp; Operational Excellence</span>
+          </span>
+        </button>
+
+        <button type="button" role="tab" aria-selected="false" data-practice-tab="capacity" class="practice-card relative overflow-hidden aspect-[16/10] lg:aspect-[4/5] bg-[var(--field-sage)] text-left p-0 border-0 cursor-pointer reveal-item" data-delay="70">
+          <img src="assets/images/training.png" alt="Capacity building and management training workshop" width="1920" height="1080" loading="lazy" class="w-full h-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 p-4 lg:p-5 bg-black/70 text-white">
+            <span class="block text-[13px] text-[var(--field-sage)]">Workshops · Scorecards</span>
+            <span class="mt-1 block text-[18px] lg:text-[20px] font-medium leading-[1.2] tracking-[-0.015em]">Capacity Building &amp; Management Trainings</span>
+          </span>
+        </button>
+
+        <button type="button" role="tab" aria-selected="false" data-practice-tab="sustainability" class="practice-card relative overflow-hidden aspect-[16/10] lg:aspect-[4/5] bg-[var(--surface)] text-left p-0 border-0 cursor-pointer reveal-item" data-delay="140">
+          <img src="assets/images/solar-louvers.jpg" alt="Solar photovoltaic louvers on a sustainable industrial building" width="864" height="1152" loading="lazy" class="w-full h-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 p-4 lg:p-5 bg-black/70 text-white">
+            <span class="block text-[13px] text-[var(--field-sage)]">Scope 1·2·3 · BRSR · CSR</span>
+            <span class="mt-1 block text-[18px] lg:text-[20px] font-medium leading-[1.2] tracking-[-0.015em]">Sustainability &amp; CSR Governance</span>
+          </span>
+        </button>
+
+        <button type="button" role="tab" aria-selected="false" data-practice-tab="humanrights" class="practice-card relative overflow-hidden aspect-[16/10] lg:aspect-[4/5] bg-[var(--field-lime)] text-left p-0 border-0 cursor-pointer reveal-item" data-delay="210">
+          <img src="assets/images/vocational-skilling.jpg" alt="Modern vocational technical skilling and 5S quality-engineering workshop in India" width="864" height="1152" loading="lazy" class="w-full h-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 p-4 lg:p-5 bg-black/70 text-white">
+            <span class="block text-[13px] text-[var(--field-sage)]">Audits · Equal Opportunity · POSH</span>
+            <span class="mt-1 block text-[18px] lg:text-[20px] font-medium leading-[1.2] tracking-[-0.015em]">Human Rights &amp; Code of Conduct</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Active Practice Dossier -->
+      <div id="practice-dossier" role="tabpanel" class="mt-4 lg:mt-6 bg-[var(--surface)] p-6 sm:p-8 lg:p-10 reveal-item" data-delay="80">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+            <div>
+              <p id="practice-detail-standards" class="m-0 text-[14px] font-medium text-[var(--accent)]">
+                Lean · TPM · 5S · Kaizen · Leading &amp; Lagging KPIs
+              </p>
+              <h3 id="practice-detail-title" class="mt-2 mb-0 font-medium text-[24px] lg:text-[32px] leading-[1.12] tracking-[-0.025em] text-[var(--ink)]">
+                Business Strategy and Operational Excellence
+              </h3>
+              <p id="practice-detail-summary" class="mt-4 mb-0 text-[16px] lg:text-[17px] leading-[1.55] text-[var(--muted)] max-w-[44ch]">
+                Aligning customer needs across every organizational tier through Lean transformation, Total Productive Maintenance, and scorecard governance.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <a id="practice-detail-cta" href="mailto:shrikantsavangikar@gmail.com?subject=Enquiry%3A%20Business%20Strategy%20%26%20Operational%20Excellence" class="btn-primary w-full sm:w-auto">
+                Request practice brief
+              </a>
+              <button id="practice-compare-btn" type="button" aria-expanded="false" class="btn-surface bg-[var(--bg)] w-full sm:w-auto">
+                Compare all four
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <p class="m-0 text-[14px] font-medium text-[var(--ink)]">Key deliverables &amp; methodology</p>
+            <ul id="practice-detail-list" class="mt-4 mb-0 pl-5 list-disc space-y-2.5 text-[16px] leading-[1.55] text-[var(--ink)]">
+              <li>Facilitation for creating business strategy based on customer needs identification and alignment across all levels.</li>
+              <li>Lean transformation aligning the organization to maximize customer value and operational agility.</li>
+              <li>Employee engagement in improving the workplace through Kaizens, 5S, and Umbrella projects.</li>
+              <li>Waste reduction and operational excellence through Total Productive Maintenance (TPM).</li>
+              <li>Lagging and leading KPIs and performance management through structured scorecards.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expandable Full-Matrix Comparison (for visitors who want all 4 side-by-side) -->
+      <div id="practice-all-grid" hidden class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-[var(--field-sage)] text-[var(--field-sage-ink)] p-6 lg:p-8">
+          <h4 class="m-0 text-[20px] font-medium">Business Strategy &amp; Operational Excellence</h4>
+          <ul class="mt-4 mb-0 pl-5 list-disc space-y-1.5 text-[15px] leading-[1.5]">
+            <li>Customer-needs business strategy across all levels</li>
+            <li>Lean transformation for customer value and agility</li>
+            <li>Kaizens, 5S, and Umbrella employee projects</li>
+            <li>Total Productive Maintenance (TPM) &amp; KPI scorecards</li>
+          </ul>
+        </div>
+        <div class="bg-[var(--surface)] text-[var(--ink)] p-6 lg:p-8">
+          <h4 class="m-0 text-[20px] font-medium">Capacity Building &amp; Management Trainings</h4>
+          <ul class="mt-4 mb-0 pl-5 list-disc space-y-1.5 text-[15px] leading-[1.5]">
+            <li>Interactive strategy and goal-setting workshops</li>
+            <li>KPI and scorecard process building for teams</li>
+            <li>Daily management processes and review mechanisms</li>
+            <li>Manufacturing and non-manufacturing value-chain excellence</li>
+          </ul>
+        </div>
+        <div class="bg-[var(--surface)] text-[var(--ink)] p-6 lg:p-8">
+          <h4 class="m-0 text-[20px] font-medium">Sustainability &amp; CSR Governance</h4>
+          <ul class="mt-4 mb-0 pl-5 list-disc space-y-1.5 text-[15px] leading-[1.5]">
+            <li>Scope 1, 2, and 3 decarbonization fundamentals &amp; mapping</li>
+            <li>BRSR facilitation, sustainability policy, and materiality targets</li>
+            <li>CSR portfolio evolution, governance, and statutory compliance</li>
+            <li>Periodic impact evaluation and community interventions</li>
+          </ul>
+        </div>
+        <div class="bg-[var(--field-lime)] text-[var(--field-lime-ink)] p-6 lg:p-8">
+          <h4 class="m-0 text-[20px] font-medium">Human Rights &amp; Code of Conduct</h4>
+          <ul class="mt-4 mb-0 pl-5 list-disc space-y-1.5 text-[15px] leading-[1.5]">
+            <li>Value-chain human rights compliance mapping</li>
+            <li>Internal and value-chain human rights compliance audits</li>
+            <li>Employee training for gender-neutral team interactions</li>
+            <li>Gender sensitization and equal-opportunity POSH programs</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: WORK — Major Consulting Assignments (Balanced 12-col Editorial Spreads) -->
+    <section id="assignments" class="page-container py-14 lg:py-20">
+      <div class="axis-grid items-end mb-12 lg:mb-16">
+        <div class="lg:pr-12 order-2 lg:order-1 mt-4 lg:mt-0">
+          <p class="reveal-item m-0 text-[16px] leading-[1.5] text-[var(--muted)] max-w-[34ch]">
+            Flagship industrial assessments and multi-year operational turnarounds across India and Sweden.
+          </p>
+        </div>
+        <div class="order-1 lg:order-2">
+          <h2 class="reveal-item m-0 font-medium text-[clamp(2.1rem,4vw,3.5rem)] leading-[1.02] tracking-[-0.035em] text-[var(--ink)]">
+            Selected assignments
+          </h2>
+        </div>
+      </div>
+
+      <!-- Assignment 1: Forbes Marshall, Chakan, Pune -->
+      <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-16 lg:pb-24">
+        <div class="lg:col-span-7 reveal-item">
+          <div class="bg-[var(--surface)] overflow-hidden">
+            <img src="assets/images/forbesmarshal.png" alt="M/s Forbes Marshall manufacturing campus in Chakan, Pune" width="775" height="516" loading="lazy" class="w-full aspect-[16/10] object-cover photo-reveal">
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 reveal-item" data-delay="80">
+          <p class="m-0 text-[14px] font-medium text-[var(--accent)] tabular">5–9 December 2023 · GRI, IR &amp; SASB</p>
+          <h3 class="mt-2 mb-0 font-medium text-[24px] lg:text-[30px] leading-[1.15] tracking-[-0.025em] text-[var(--ink)]">
+            M/s Forbes Marshall, Chakan, Pune
+          </h3>
+          <p class="mt-4 mb-0 text-[16px] leading-[1.55] text-[var(--muted)]">
+            Comprehensive 3-day on-site sustainability assessment executed by 3 assessors across Governance &amp; Strategy, Environmental, Social &amp; Economic dimensions, including executive orientation, facility verification audits, peer benchmarking, and strategic actions.
+          </p>
+          <div class="mt-6 grid grid-cols-2 gap-4 tabular">
+            <div class="bg-[var(--field-forest)] text-[var(--field-forest-ink)] p-5">
+              <p class="m-0 text-[28px] font-medium leading-none" data-count="3" data-suffix=" days">3 days</p>
+              <p class="mt-1.5 mb-0 text-[13px] text-[var(--field-sage)]">On-site verification audit</p>
+            </div>
+            <div class="bg-[var(--surface)] text-[var(--ink)] p-5">
+              <p class="m-0 text-[28px] font-medium leading-none" data-count="3" data-suffix=" assessors">3 assessors</p>
+              <p class="mt-1.5 mb-0 text-[13px] text-[var(--muted)]">Executive &amp; plant review</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Assignment 2: AB SKF, Göteborg, Sweden -->
+      <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1 reveal-item">
+          <p class="m-0 text-[14px] font-medium text-[var(--accent)] tabular">March 2024 – April 2026 · International TPM</p>
+          <h3 class="mt-2 mb-0 font-medium text-[24px] lg:text-[30px] leading-[1.15] tracking-[-0.025em] text-[var(--ink)]">
+            AB SKF, Göteborg, Sweden
+          </h3>
+          <p class="mt-4 mb-0 text-[16px] leading-[1.55] text-[var(--muted)]">
+            Two-year full-time international engagement led by Shrikant Savangikar to improve the efficiency of 3 Swedish factories through 5S workplace organization, SKF Production System training, 5-pillar TPM governance, and measurable Factory OEE uplift.
+          </p>
+          <div class="mt-6 grid grid-cols-2 gap-4 tabular">
+            <div class="bg-[var(--field-sage)] text-[var(--field-sage-ink)] p-5">
+              <p class="m-0 text-[28px] font-medium leading-none" data-count="3" data-suffix=" factories">3 factories</p>
+              <p class="mt-1.5 mb-0 text-[13px]">5-pillar TPM &amp; 5S rollout</p>
+            </div>
+            <div class="bg-[var(--field-lime)] text-[var(--field-lime-ink)] p-5">
+              <p class="m-0 text-[28px] font-medium leading-none" data-count="24" data-suffix=" months">24 months</p>
+              <p class="mt-1.5 mb-0 text-[13px]">OEE &amp; governance lift</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 order-1 lg:order-2 reveal-item" data-delay="80">
+          <div class="bg-[var(--surface)] overflow-hidden">
+            <img src="assets/images/sweden-factory.jpg" alt="AB SKF Göteborg Sweden precision bearing facility and 5S shop floor" width="1248" height="832" loading="lazy" class="w-full aspect-[16/10] object-cover photo-reveal">
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 5: LEADERSHIP — Portrait as drop cap + Core Team Dossiers -->
+    <section id="leadership" class="page-container py-16 lg:py-24 bg-[var(--surface)]">
+      <div class="axis-grid mb-12 lg:mb-16">
+        <div class="hidden lg:block"></div>
+        <div>
+          <h2 class="reveal-item m-0 font-medium text-[clamp(2rem,4vw,3.5rem)] leading-[1.02] tracking-[-0.03em] text-[var(--ink)]">
+            Core leadership
+          </h2>
+        </div>
+      </div>
+
+      <!-- 1. Shrikant Savangikar — Drop-cap portrait statement -->
+      <article class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start pb-12 lg:pb-20">
+        <div class="lg:col-span-2 text-[14px] text-[var(--muted)] order-2 lg:order-1 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-4 lg:gap-3 bg-[var(--bg)] lg:bg-transparent p-5 lg:p-0 reveal-item">
+          <div>
+            <span class="block text-[var(--ink)] font-medium">Education</span>
+            <span>VJTI, Mumbai</span>
+          </div>
+          <div class="lg:pt-3">
+            <span class="block text-[var(--ink)] font-medium">Experience</span>
+            <span class="tabular">40+ years</span>
+          </div>
+          <div class="lg:pt-3">
+            <span class="block text-[var(--ink)] font-medium">Recognition</span>
+            <span>Mahatma Award</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-10 order-1 lg:order-2 reveal-item">
+          <p class="word-reveal m-0 text-[22px] lg:text-[clamp(24px,2.4vw,36px)] leading-[1.24] tracking-[-0.02em] text-[var(--muted)]">
+            <img src="assets/images/shrikant-savangikar.png" alt="Portrait of Shrikant Savangikar, CEO and Managing Director" width="220" height="260" loading="lazy" class="portrait-dropcap">
+            <strong class="font-medium text-[var(--ink)]">Shrikant Savangikar, CEO and Managing Director,</strong> is a Production Engineer from VJTI Mumbai with 40+ years of turnaround leadership across SKF Bearings (30 years as Director – Business Excellence, Quality &amp; Sustainability, and Factory Manager), NRB Bearings (7 years), and Crompton Greaves (3 years).
+          </p>
+          <p class="mt-6 mb-0 text-[20px] lg:text-[26px] leading-[1.3] tracking-[-0.015em] text-[var(--muted)]">
+            At SKF Pune he ranked the factory in the group's top three, launched corporate decarbonization and energy optimization programs, founded benchmark CSR initiatives in youth skilling and lake rejuvenation, and led a two-year TPM assignment at SKF Sweden (2024–2026).
+          </p>
+        </div>
+      </article>
+
+      <!-- 2. Dr. Razia Patel & 3. Prashant Pednekar -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 pt-8">
+        <div class="hidden lg:block lg:col-span-2"></div>
+
+        <article class="lg:col-span-5 bg-[var(--bg)] p-7 lg:p-9 reveal-item">
+          <div class="flex items-start gap-5">
+            <img src="assets/images/razia-patel.png" alt="Portrait of Dr. Razia Patel, Director of CSR and Social Interventions" width="180" height="180" loading="lazy" class="w-20 h-20 object-cover object-top shrink-0">
+            <div>
+              <h3 class="m-0 text-[22px] font-medium tracking-[-0.02em] text-[var(--ink)]">Dr. Razia Patel</h3>
+              <p class="mt-1 mb-0 text-[14px] text-[var(--accent)] font-medium">Director: CSR, Human Rights &amp; Gender Sensitivity</p>
+            </div>
+          </div>
+          <p class="mt-6 mb-0 text-[16px] leading-[1.55] text-[var(--muted)]">
+            Acclaimed social researcher and educationist with 35 years of experience. Former Associate Professor &amp; Head of the Minority Cell at the Indian Institute of Education, Pune. Collaborated with Tech Mahindra, SKF, NEG-FIRE, and NCAS on municipal girls' education, and served on Planning Commission Working Groups (10th–12th Five-Year Plans) and the High-Level Committee on the Status of Women in India.
+          </p>
+        </article>
+
+        <article class="lg:col-span-5 bg-[var(--bg)] p-7 lg:p-9 reveal-item" data-delay="90">
+          <div class="flex items-start gap-5">
+            <img src="assets/images/prashant-pednekar.png" alt="Portrait of Prashant Pednekar, Lead Assessor and Sustainability Consultant" width="78" height="91" loading="lazy" class="w-20 h-20 object-cover object-top shrink-0">
+            <div>
+              <h3 class="m-0 text-[22px] font-medium tracking-[-0.02em] text-[var(--ink)]">Prashant Pednekar</h3>
+              <p class="mt-1 mb-0 text-[14px] text-[var(--accent)] font-medium">Lead Assessor &amp; Sustainability Consultant (Assignment Basis)</p>
+            </div>
+          </div>
+          <p class="mt-6 mb-0 text-[16px] leading-[1.55] text-[var(--muted)]">
+            Over 30 years of experience, including heading Corporate Sustainability at SKF India. Qualified CII-ITC Sustainability Assessor, Certified CII-GreenCo Facilitator, Lean Six Sigma Master Black Belt, and ISO 9001 Lead Auditor with certifications in GRI, GHG Emissions, Biodiversity, VSM, and TRIZ Level 1 across Metal, Cement, Automotive, IT, Oil &amp; Gas, and F&amp;B sectors.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT — Sentence, place photograph, two links -->
+    <section id="contact" class="page-container py-16 lg:py-24">
+      <div class="mb-8">
+        <h2 class="reveal-item m-0 font-medium text-[clamp(1.75rem,2.6vw,2.25rem)] leading-[1.05] tracking-[-0.025em] text-[var(--accent)]">
+          Contact us
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-start">
+        <div class="lg:col-span-5 reveal-item">
+          <p class="word-reveal m-0 font-normal text-[24px] lg:text-[34px] leading-[1.14] tracking-[-0.025em] text-[var(--ink)] max-w-[26ch]">
+            Write to us for sustainability assessments, TPM turnarounds, BRSR facilitation, or leadership training.
+          </p>
+        </div>
+
+        <div class="hidden lg:block lg:col-span-2"></div>
+
+        <div class="lg:col-span-2 flex items-start gap-6 lg:block reveal-item" data-delay="80">
+          <img src="assets/images/training.png" alt="Sustainable Solutions training and consultancy studio in Pune" width="1920" height="1080" loading="lazy" class="w-24 h-24 lg:w-40 lg:h-40 object-cover shrink-0">
+        </div>
+
+        <div class="lg:col-span-3 reveal-item" data-delay="140">
+          <p class="m-0 text-[18px] font-medium text-[var(--ink)]">Start a conversation</p>
+          <div class="mt-4 flex flex-col gap-1.5 text-[18px]">
+            <a href="mailto:shrikantsavangikar@gmail.com" class="py-1.5 inline-block text-[var(--ink)] underline underline-offset-4 hover:text-[var(--accent)] break-all">
+              shrikantsavangikar@gmail.com
+            </a>
+            <a href="tel:+919765999566" class="py-1.5 inline-block text-[var(--ink)] underline underline-offset-4 hover:text-[var(--accent)] tabular">
+              +91 9765999566
+            </a>
+          </div>
+          <p class="mt-5 mb-0 text-[14px] leading-[1.55] text-[var(--muted)]">
+            Warje &amp; Kothrud, Pune · Maharashtra, India
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 7: FOOTER — Name first, places under it -->
+  <footer class="relative overflow-hidden bg-[var(--field-forest)] text-[var(--field-forest-ink)] page-container pt-14 lg:pt-20 pb-24 lg:pb-12">
+    <!-- Subtle moving botanical & architectural contour pattern -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.11]">
+      <svg viewBox="0 0 1440 600" class="w-[115%] h-[115%] -top-[7%] -left-[7%] relative footer-canopy-a" fill="none">
+        <circle cx="1120" cy="140" r="320" stroke="#d1ddd3" stroke-width="1.2" stroke-dasharray="8 10"/>
+        <circle cx="1120" cy="140" r="240" stroke="#d1ddd3" stroke-width="1"/>
+        <circle cx="1120" cy="140" r="160" stroke="#d1ddd3" stroke-width="1" stroke-dasharray="4 8"/>
+        <path d="M-40 420 C280 280, 620 520, 960 320 C1180 190, 1340 240, 1520 140" stroke="#d1ddd3" stroke-width="1.2"/>
+        <path d="M-40 480 C300 340, 640 560, 980 370 C1200 240, 1360 290, 1520 190" stroke="#d1ddd3" stroke-width="1"/>
+      </svg>
+      <svg viewBox="0 0 1440 600" class="w-[110%] h-[110%] absolute inset-0 footer-canopy-b" fill="none">
+        <circle cx="260" cy="460" r="260" stroke="#d1ddd3" stroke-width="1" stroke-dasharray="6 12"/>
+        <circle cx="260" cy="460" r="180" stroke="#d1ddd3" stroke-width="1"/>
+        <path d="M120 60 C380 180, 560 40, 840 160 C1060 250, 1280 120, 1480 220" stroke="#d1ddd3" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <div class="relative z-10 overflow-hidden reveal-item">
+      <p class="m-0 font-medium text-[clamp(2.4rem,8.4vw,7.5rem)] leading-[0.94] tracking-[-0.045em] wordmark-kinetic">
+        Sustainable Solutions
+      </p>
+    </div>
+
+    <div class="relative z-10 mt-16 lg:mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start reveal-item" data-delay="80">
+      <div class="lg:col-span-5 flex flex-col gap-3">
+        <a href="mailto:shrikantsavangikar@gmail.com" class="text-[22px] lg:text-[32px] font-medium tracking-[-0.02em] text-[var(--field-sage)] hover:text-white no-underline break-all">
+          shrikantsavangikar@gmail.com
+        </a>
+        <a href="tel:+919765999566" class="text-[22px] lg:text-[32px] font-medium tracking-[-0.02em] text-[var(--field-sage)] hover:text-white no-underline tabular">
+          +91 9765999566
+        </a>
+      </div>
+
+      <div class="hidden lg:block lg:col-span-1"></div>
+
+      <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-8 text-[15px] leading-[1.6]">
+        <div>
+          <p class="m-0 font-medium text-white">Registered Office</p>
+          <p class="mt-2 mb-0 text-[var(--field-sage)]">
+            S. No. 116/7, R SQUARE, Office No. 110, Near Highway, Warje, Pune 411058, Maharashtra, India
+          </p>
+        </div>
+        <div>
+          <p class="m-0 font-medium text-white">Correspondence</p>
+          <p class="mt-2 mb-0 text-[var(--field-sage)]">
+            P17 Suyog Heights, Sneh Paradise, Rambaug Colony, Kothrud, Pune 411038
+          </p>
+        </div>
+        <div>
+          <p class="m-0 font-medium text-white">Sections</p>
+          <ul class="mt-2 mb-0 list-none p-0 space-y-1.5">
+            <li><a href="#context" class="text-[var(--field-sage)] hover:text-white no-underline">The Context</a></li>
+            <li><a href="#practice" class="text-[var(--field-sage)] hover:text-white no-underline">Areas of Expertise</a></li>
+            <li><a href="#assignments" class="text-[var(--field-sage)] hover:text-white no-underline">Assignments</a></li>
+            <li><a href="#leadership" class="text-[var(--field-sage)] hover:text-white no-underline">Leadership</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative z-10 mt-20 pt-6 flex flex-col sm:flex-row justify-between gap-4 text-[13px] text-[var(--field-sage)]">
+      <p class="m-0">© 2026 Sustainable Solutions Pvt. Ltd. · Consultancy · Training · Advocacy</p>
+      <a href="#top" class="text-[var(--field-sage)] hover:text-white no-underline">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- MOBILE THUMB-ZONE ACTION BAR (< lg) -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[var(--field-forest)] text-[var(--field-forest-ink)] grid grid-cols-2">
+    <a href="tel:+919765999566" class="flex items-center justify-center min-h-[52px] text-[15px] font-medium text-[var(--field-sage)] no-underline tabular">
+      Call +91 97659 99566
+    </a>
+    <a href="#contact" class="flex items-center justify-center min-h-[52px] bg-[var(--accent)] text-[var(--accent-ink)] text-[15px] font-medium no-underline">
+      Engage with us
+    </a>
+  </div>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

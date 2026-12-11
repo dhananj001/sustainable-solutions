@@ -1,0 +1,368 @@
+/* Sustainable Solutions Pvt. Ltd. — Editorial Report Design System */
+:root {
+  --bg: #ffffff;
+  --surface: #f4f6f4;
+  --ink: #0c120e;
+  --muted: #4b554e;
+  --accent: #1f513b;
+  --accent-hover: #163d2c;
+  --accent-ink: #ffffff;
+  --field-sage: #d1ddd3;
+  --field-sage-ink: #0c120e;
+  --field-forest: #162c20;
+  --field-forest-ink: #f4f6f4;
+  --field-lime: #e2ecc8;
+  --field-lime-ink: #0c120e;
+
+  --step-small: clamp(0.8125rem, 0.8rem + 0.1vw, 0.875rem);
+  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --step-lead: clamp(1.25rem, 1.1rem + 0.65vw, 1.5625rem);
+  --step-head: clamp(2rem, 1.35rem + 2.9vw, 3.75rem);
+  --step-hero: clamp(2.5rem, 1.6rem + 4.4vw, 5.5rem);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --t-press: 140ms;
+  --t-hover: 180ms;
+  --t-reveal: 850ms;
+
+  --margin-page: clamp(1.25rem, 3.3vw, 3rem);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-size: var(--step-body);
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* 42% Editorial Vertical Axis Layout */
+.axis-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .axis-grid {
+    grid-template-columns: 42fr 58fr;
+    gap: 0;
+  }
+}
+
+.page-container {
+  width: 100%;
+  padding-inline: var(--margin-page);
+}
+
+/* Masked Headline Signature Reveal */
+.line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+}
+
+.line-inner {
+  display: block;
+  transform: translateY(0);
+  transition: transform 900ms var(--ease-expo);
+}
+
+.js-anim .line-inner.is-pending {
+  transform: translateY(108%);
+}
+
+/* Word-by-word editorial statement reveal */
+.word-reveal .word-token {
+  display: inline-block;
+  transition:
+    opacity 620ms var(--ease-expo),
+    transform 620ms var(--ease-expo);
+}
+
+.js-anim .word-reveal.is-pending .word-token {
+  opacity: 0.18;
+  transform: translateY(8px);
+}
+
+/* Subtle architectural image scale settle (bidirectional on scroll) */
+.photo-reveal {
+  transform: scale(1);
+  opacity: 1;
+  transition:
+    transform 1050ms var(--ease-expo),
+    opacity 750ms var(--ease-expo);
+}
+
+.js-anim .photo-reveal.is-pending {
+  transform: scale(1.045);
+  opacity: 0.7;
+}
+
+/* SVG Corridor Path Draw Animation */
+.corridor-path {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1200ms var(--ease-expo);
+}
+
+.js-anim .corridor-path.is-pending {
+  stroke-dashoffset: 320;
+}
+
+/* Practice dossier smooth text swap */
+.dossier-swap {
+  transition:
+    opacity 260ms var(--ease-out),
+    transform 260ms var(--ease-out);
+}
+
+.dossier-swap.is-swapping {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+/* Choreographed Section Entrances */
+.reveal-item {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--t-reveal) var(--ease-expo),
+    transform var(--t-reveal) var(--ease-expo);
+}
+
+.js-anim .reveal-item.is-pending {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+/* Subtle continuous drift on featured architectural photograph */
+@keyframes slowDrift {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  50% { transform: scale(1.045) translate3d(-0.6%, -0.4%, 0); }
+  100% { transform: scale(1) translate3d(0, 0, 0); }
+}
+
+.photo-drift {
+  animation: slowDrift 22s var(--ease-soft) infinite;
+  will-change: transform;
+}
+
+/* Unified 4-Practice Visual Selector Cards */
+.practice-card img {
+  transition: transform 620ms var(--ease-expo);
+}
+
+.practice-card:hover img,
+.practice-card.is-active img {
+  transform: scale(1.04);
+}
+
+.practice-card.is-active {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+/* Mobile Accordion Indicator */
+.practice-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.practice-accordion .accordion-icon::before {
+  content: "+";
+}
+
+.practice-accordion[open] .accordion-icon::before {
+  content: "−";
+}
+
+/* Primary & Secondary Interactive Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 500;
+  font-size: var(--step-small);
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  transition:
+    background-color var(--t-hover) ease,
+    transform var(--t-press) var(--ease-out);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-surface {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-weight: 500;
+  font-size: var(--step-small);
+  border: 0;
+  cursor: pointer;
+  transition:
+    background-color var(--t-hover) ease,
+    color var(--t-hover) ease,
+    transform var(--t-press) var(--ease-out);
+}
+
+.btn-surface.text-left {
+  justify-content: flex-start;
+  text-align: left;
+  padding: 0.95rem 1.25rem;
+}
+
+.btn-surface:hover {
+  background-color: var(--field-sage);
+}
+
+.btn-surface[aria-selected="true"] {
+  background-color: var(--ink);
+  color: var(--bg);
+}
+
+.btn-surface:active {
+  transform: scale(0.98);
+}
+
+/* Drop-cap portrait float in Leadership section */
+.portrait-dropcap {
+  float: left;
+  width: 3.6em;
+  height: 3.6em;
+  margin-right: 0.55em;
+  margin-bottom: 0.15em;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@media (max-width: 639px) {
+  .portrait-dropcap {
+    width: 88px;
+    height: 88px;
+    margin-right: 0.75rem;
+    margin-bottom: 0.25rem;
+  }
+}
+
+/* Tabular figures for real data */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion */
+/* Knocked-out moving imagery inside footer wordmark (Text Masking) */
+@keyframes wordmarkPan {
+  0% { background-position: 0% 25%; }
+  50% { background-position: 100% 55%; }
+  100% { background-position: 0% 25%; }
+}
+
+.wordmark-kinetic {
+  color: var(--field-forest-ink);
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) { /* taste-skill-ignore */
+  .wordmark-kinetic {
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: url("images/wordmark-mask-custom.jpg");
+    background-size: 140% auto;
+    background-position: 0% 35%;
+    -webkit-background-clip: text; /* taste-skill-ignore */
+    background-clip: text; /* taste-skill-ignore */
+    filter: brightness(1.18) contrast(1.04) saturate(1.12);
+    animation: wordmarkPan 60s ease-in-out infinite;
+    will-change: background-position;
+  }
+}
+
+/* Footer kinetic canopy contour drift */
+@keyframes canopyDrift {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(-24px, -14px, 0) rotate(4deg); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+}
+
+@keyframes canopyDriftAlt {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(20px, 12px, 0) rotate(-3deg); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+}
+
+.footer-canopy-a {
+  animation: canopyDrift 56s ease-in-out infinite;
+  will-change: transform;
+}
+
+.footer-canopy-b {
+  animation: canopyDriftAlt 68s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .line-inner,
+  .reveal-item,
+  .word-reveal .word-token,
+  .photo-reveal,
+  .corridor-path,
+  .dossier-swap,
+  .practice-card img,
+  .photo-drift,
+  .footer-canopy-a,
+  .footer-canopy-b,
+  .wordmark-kinetic {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
