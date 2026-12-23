@@ -192,61 +192,63 @@
     });
   }
 
-  // 4. Interactive Practice & Standards Matrix (The Live Thing)
+  // 4. Interactive Practice & Standards Matrix (Full Verbatim PDF Content)
   const practiceData = {
     strategy: {
       title: 'Business Strategy and Operational Excellence',
       summary:
-        'Aligning customer needs across every organizational tier through Lean transformation, Total Productive Maintenance, and scorecard governance.',
-      standards: 'Lean · TPM · 5S · Kaizen · Leading & Lagging KPIs',
+        'Consultancy, Training, and Advocacy in business strategy, Lean transformation, TPM, and performance management.',
+      standards: 'Lean · TPM · 5S · Kaizens · Scorecards',
       deliverables: [
-        'Facilitation for creating business strategy based on customer needs identification and alignment across all levels.',
-        'Lean transformation aligning the organization to maximize customer value and operational agility.',
+        'Facilitation for creating business strategy based on customer needs identification and alignment across the organization at all levels, creating engagement and commitment.',
+        'Lean transformation aligning the organization to maximize customer value and agility.',
         'Employee engagement in improving the workplace through Kaizens, 5S, and Umbrella projects.',
-        'Waste reduction and operational excellence through Total Productive Maintenance (TPM).',
-        'Lagging and leading KPIs and performance management through structured scorecards.'
+        'Achieving waste reduction and operational excellence through Total Productive Maintenance (TPM).',
+        'Lagging and leading KPIs and performance management through scorecards.'
       ],
       mailtoSubject: 'Enquiry: Business Strategy & Operational Excellence (TPM / Lean)'
     },
     capacity: {
       title: 'Capacity Building and Management Trainings',
       summary:
-        'Interactive workshops involving all employees to embed daily management processes, review mechanisms, and value-chain excellence.',
-      standards: 'Interactive Workshops · Scorecards · Daily Management',
+        'Structured workshops, scorecard processes, and daily management systems across manufacturing and non-manufacturing value chains.',
+      standards: 'Workshops · Scorecards · Daily Management',
       deliverables: [
         'Strategy building, goal setting, and monitoring through interactive workshops involving all employees.',
-        'KPI and scorecard process building for operational teams and senior management.',
-        'Daily management processes for sustained excellence and operational efficiency with strong review mechanisms.',
+        'KPI and scorecard process building for operational teams and management.',
+        'Daily management processes for sustained excellence and operational efficiency, setting up strong review mechanisms.',
         'Business excellence in manufacturing and non-manufacturing processes across the value chain.'
       ],
       mailtoSubject: 'Enquiry: Capacity Building & Management Trainings'
     },
     sustainability: {
-      title: 'Sustainability & CSR Governance',
+      title: 'Sustainability',
       summary:
-        'End-to-end decarbonization mapping across Scope 1, 2, and 3 alongside BRSR facilitation, materiality matrices, and statutory CSR governance.',
-      standards: 'Scope 1·2·3 · BRSR · GRI · SASB · CSR Impact',
+        'Decarbonization fundamentals, BRSR reporting, materiality mapping, CSR portfolio governance, and community interventions.',
+      standards: 'Scope 1·2·3 · BRSR · Materiality · CSR Governance',
       deliverables: [
-        'Training management teams on sustainability and decarbonization fundamentals (Scope 1, 2, and 3).',
-        'Business Responsibility and Sustainability Report (BRSR) facilitation, company sustainability policy, and reporting.',
-        'Mapping carbon emissions across Scope 1, 2, and 3, evolving targets against the materiality matrix, and emission-reduction workshops.',
-        'Designing CSR program portfolios aligned with stakeholder aspirations, materiality, and organizational capability.',
-        'Setting up CSR governance frameworks, monitoring statutory compliances, periodic impact evaluation, and community intervention advocacy.'
+        'Training of management teams on sustainability and decarbonization fundamentals (Scope 1, 2, and 3).',
+        'Business Responsibility and Sustainability Report (BRSR) facilitation, company sustainability policy, and sustainability reporting.',
+        'Mapping of carbon emissions across Scope 1, Scope 2, and Scope 3, evolving targets with reference to the materiality matrix, and identifying avenues and workshops for reducing emissions to desired targets.',
+        'Designing CSR program portfolio evolution in alignment with stakeholder aspirations mapping, materiality, business strategy, organizational aspirations, and capability.',
+        'Setting up CSR governance frameworks for the organization and monitoring statutory compliances.',
+        'Periodic CSR program impact analysis and evaluation.',
+        'Advocacy support for launching and monitoring CSR community interventions aligning company goals with community needs.'
       ],
       mailtoSubject: 'Enquiry: Sustainability, BRSR & CSR Governance'
     },
     humanrights: {
       title: 'Human Rights and Code of Conduct Capacity Building',
       summary:
-        'Value-chain human rights compliance audits and gender-sensitization workshops that foster an equal-opportunity workplace.',
-      standards: 'Value-Chain Audits · POSH · Gender Neutrality · National & International Norms',
+        'Value-chain human rights compliance mapping, audits, gender-neutral team interactions, and POSH sensitization programs.',
+      standards: 'Value-Chain Audits · Equal Opportunity · POSH',
       deliverables: [
-        'Mapping human rights compliance through the value chain and ensuring alignment with national and international norms.',
-        'Human rights compliance audits within the organization and across the value chain with ongoing monitoring.',
+        'Mapping of human rights compliance through the value chain within the organization and ensuring compliance with national and international norms.',
+        'Human rights compliance audits within the organization and across the value chain, alongside ongoing compliance monitoring.',
         'Employee training for gender-neutral individual interactions within teams.',
-        'Gender sensitization programs for fostering an equal-opportunity workplace, including POSH compliance programs.'
+        'Gender sensitization programs for fostering an equal opportunity workplace, including POSH programs.'
       ],
-      mailtoSubject: 'Enquiry: Human Rights & POSH Capacity Building'
+      mailtoSubject: 'Enquiry: Human Rights & Code of Conduct Capacity Building'
     }
   };
 
@@ -256,8 +258,6 @@
   const detailStandards = document.getElementById('practice-detail-standards');
   const detailList = document.getElementById('practice-detail-list');
   const detailCta = document.getElementById('practice-detail-cta');
-  const compareBtn = document.getElementById('practice-compare-btn');
-  const allGrid = document.getElementById('practice-all-grid');
 
   const dossierPanel = document.getElementById('practice-dossier');
 
@@ -309,15 +309,6 @@
       selectPractice(btn.getAttribute('data-practice-tab'));
     });
   });
-
-  if (compareBtn && allGrid) {
-    compareBtn.addEventListener('click', () => {
-      const isOpen = compareBtn.getAttribute('aria-expanded') === 'true';
-      compareBtn.setAttribute('aria-expanded', String(!isOpen));
-      compareBtn.textContent = isOpen ? 'Compare all four' : 'Hide comparison';
-      allGrid.hidden = isOpen;
-    });
-  }
 
   // 5. Sticky Header & Mobile Floating Dock: compact + hide on scroll down, reveal on scroll up
   const siteHeader = document.getElementById('site-header');
